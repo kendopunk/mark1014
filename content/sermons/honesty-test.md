@@ -34,7 +34,7 @@ _A multiple-choice "honesty test." Read each question, let the children vote on 
 
 It's hard to be completely honest. Most of the time, we're dishonest because we're afraid. Sometimes, we're dishonest because we don't want to hurt someone's feelings. Here's a tough one:
 
-**5.** Your friend bought some new clothes that she really likes. You think they look awful. She asks you if you like them. What should you say?
+**4.** Your friend bought some new clothes that she really likes. You think they look awful. She asks you if you like them. What should you say?
 
 - **A.** "I like them if you like them."
 - **B.** "I wouldn't wear them."
