@@ -1,0 +1,90 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+/*
+ * Soft, light liturgical palette.
+ * Use these as Tailwind utilities, e.g. bg-parchment, text-ink, border-gold/40.
+ */
+@theme {
+  --color-parchment: #fbf7f0; /* page background */
+  --color-linen: #f3ece0; /* cards, panels */
+  --color-ink: #33404f; /* body text */
+  --color-ink-soft: #5d6b7a; /* secondary text */
+  --color-gold: #b48a4c; /* accents, links */
+  --color-gold-light: #e8d6b5;
+  --color-sky: #9dbad0; /* heavenly blue */
+  --color-sky-light: #e3edf4;
+  --color-sage: #9fb79c;
+  --color-sage-light: #e6eee3;
+  --color-rose: #d9aaa2;
+  --color-rose-deep: #b5594f; /* PDF icon */
+
+  --font-serif: var(--font-lora), ui-serif, Georgia, serif;
+  --font-sans: var(--font-source-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  @apply bg-parchment text-ink font-sans;
+  /* A gentle "light from above" wash at the top of every page */
+  background-image: radial-gradient(
+    ellipse 80% 320px at 50% 0%,
+    color-mix(in srgb, var(--color-sky-light) 80%, transparent),
+    transparent
+  );
+  background-repeat: no-repeat;
+}
+
+/* Pagefind UI theming — see https://pagefind.app/docs/ui/ */
+.pagefind-ui {
+  --pagefind-ui-primary: var(--color-gold);
+  --pagefind-ui-text: var(--color-ink);
+  --pagefind-ui-background: var(--color-parchment);
+  --pagefind-ui-border: var(--color-gold-light);
+  --pagefind-ui-tag: var(--color-linen);
+  --pagefind-ui-border-width: 1px;
+  --pagefind-ui-border-radius: 12px;
+  --pagefind-ui-font: var(--font-sans);
+}
+
+.pagefind-ui mark {
+  background-color: var(--color-gold-light);
+  color: inherit;
+}
+
+/* Sermon scripture quotes already include their own quotation marks. */
+.prose blockquote p::before,
+.prose blockquote p::after {
+  content: none;
+}
+
+/*
+ * Print / "Save as PDF" styles. Site chrome is hidden with Tailwind's print:
+ * variant in the components; these rules tidy up the sermon itself.
+ */
+@page {
+  margin: 0.75in;
+}
+
+@media print {
+  body {
+    background: none;
+    color: black;
+    font-size: 11pt;
+  }
+
+  /* Keep headings with the text that follows, and table rows in one piece. */
+  .prose :is(h2, h3) {
+    break-after: avoid;
+  }
+  .prose :is(tr, blockquote, li) {
+    break-inside: avoid;
+  }
+
+  /* Paper can't be clicked, so print the address after each outside link. */
+  .prose a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.8em;
+    font-weight: normal;
+    word-break: break-all;
+  }
+}
