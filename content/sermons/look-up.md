@@ -18,6 +18,8 @@ tags:
   ]
 ---
 
+_I thought of this one while watching YouTube videos of people so busy looking at their phones that they walked straight into fountains, parking meters, and lamp posts. They're funny to watch as long as nobody gets hurt, but they got me thinking about how often we keep our eyes down and miss what's right in front of us, including God._
+
 _Bring your phone and keep it in your hand the whole time. Every so often, glance down at it in the middle of a sentence, then catch yourself and look back up. The kids will notice, and that's the point!_
 
 ## My New Phone
