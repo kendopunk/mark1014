@@ -1,5 +1,5 @@
 ---
-title: "John the Baptist and the Phobias"
+title: "John the Baptist and Phobias"
 scripture:
   - "Mark 1:1-8"
   - "Psalm 27:1"

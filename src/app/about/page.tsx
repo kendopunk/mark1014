@@ -18,21 +18,21 @@ export default function AboutPage() {
       <div className="prose prose-lg mt-8 max-w-none prose-stone prose-headings:font-serif prose-headings:text-ink">
         <p className="lead">
           I started writing children&rsquo;s sermons back in 2010 after being
-          called by the Holy Spirit seemingly out of nowhere - that&apos;s an
-          entirely different story. On Sunday mornings, the kids would come up
-          front during the worship service, sit down on the steps, and wait to
-          see what I had brought them that day. This site is my way of
+          called by the Holy Spirit seemingly out of nowhere &mdash; that&apos;s
+          an entirely different story. On Sunday mornings, the kids would come
+          up front during the worship service, sit down on the steps, and wait
+          to see what I had brought them that day. This site is my way of
           preserving those messages and sharing them with anyone who might find
           them useful.
         </p>
 
         <p>
           Over the years, the ideas came from just about everywhere: a
-          restaurant in an airport, a morning when I hit every red light on the
-          way to church, a local radio show, the back seat of the car on the way
-          to soccer practice, YouTube videos of people walking into fountains
-          while staring at their phones, and even a drug commercial on TV. Most
-          weeks, I started with the Gospel reading and asked myself one
+          restaurant in an airport, one morning when I hit every red light on
+          the way to church, a local radio show, the back seat of the car on the
+          way to soccer practice, YouTube videos of people walking into
+          fountains while staring at their phones, and even a drug commercial on
+          TV. Most weeks, I started with the Gospel reading and asked myself one
           question: what in a child&rsquo;s everyday world could help them see
           what Jesus was saying?
         </p>
@@ -103,8 +103,8 @@ export default function AboutPage() {
           long time to really understand what God&rsquo;s Word is all about, and
           creating these children&rsquo;s sermons has helped me understand the
           Bible just as much as, if not more, than the children I presented them
-          to. I hope they bring a little joy, and a little of God&rsquo;s love,
-          to your Sunday mornings too.
+          to. I hope they bring a little joy and a little of God&rsquo;s love to
+          your Sunday mornings too.
         </p>
         <p>
           If you have questions, feedback, or a story about using one of these
