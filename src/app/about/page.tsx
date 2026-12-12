@@ -106,6 +106,14 @@ export default function AboutPage() {
           to. I hope they bring a little joy, and a little of God&rsquo;s love,
           to your Sunday mornings too.
         </p>
+        <p>
+          If you have questions, feedback, or a story about using one of these
+          sermons, I&rsquo;d love to hear from you at{" "}
+          <a href="mailto:mark1014sermons@gmail.com">
+            mark1014sermons@gmail.com
+          </a>
+          .
+        </p>
       </div>
     </article>
   );

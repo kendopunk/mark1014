@@ -101,8 +101,9 @@ export default async function SermonPage({ params }: PageProps<"/sermons/[slug]"
           </p>
         )}
         {sermon.tags.length > 0 && (
-          // Ignored for excerpts, but filters inside are still picked up by Pagefind.
-          <div className="mt-4 flex flex-wrap gap-2 print:hidden" data-pagefind-ignore>
+          // Indexed (weighted above body text) so searching "object lesson" finds
+          // sermons tagged with it; each tag is also exposed as a "tag" filter.
+          <div className="mt-4 flex flex-wrap gap-2 print:hidden" data-pagefind-weight="3">
             {sermon.tags.map((tag) => (
               <span key={tag} data-pagefind-filter="tag">
                 <Tag>{tag}</Tag>

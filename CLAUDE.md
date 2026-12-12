@@ -23,7 +23,7 @@ A static site (Next.js App Router, `output: "export"`) that publishes children's
 ## Search (Pagefind)
 
 - `npm run build` = `next build && pagefind --site out`. The index is written to `out/pagefind/` and does not exist in `next dev`.
-- Only elements with `data-pagefind-body` are indexed (the sermon `<article>`). Filters use `data-pagefind-filter` (scripture, season, tag), and excerpt noise is excluded with `data-pagefind-ignore`. The season line is indexed with `data-pagefind-weight="5"` so season searches rank above passing mentions in body text; tags are filters only, not searchable text.
+- Only elements with `data-pagefind-body` are indexed (the sermon `<article>`). Filters use `data-pagefind-filter` (scripture, season, tag), and excerpt noise is excluded with `data-pagefind-ignore`. The season line is indexed with `data-pagefind-weight="5"` so season searches rank above passing mentions in body text, and tags are indexed with `data-pagefind-weight="3"` so tag searches (e.g. "object lesson") also find tagged sermons.
 - The UI is loaded at runtime from `/pagefind/pagefind-ui.js` in `src/components/PagefindSearch.tsx`. Do not import it through the bundler.
 
 ## SEO

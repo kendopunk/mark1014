@@ -9,9 +9,12 @@ export const site = {
    * URLs, the sitemap, robots.txt, and social share links.
    * Set SITE_URL when building, or change the fallback here once you have a domain.
    */
-  url: (process.env.SITE_URL ?? "https://YOUR-PROJECT-ID.web.app").replace(/\/$/, ""),
+  url: (process.env.SITE_URL ?? "https://YOUR-PROJECT-ID.web.app").replace(
+    /\/$/,
+    "",
+  ),
   /** Shown as the author in search-engine structured data. */
-  author: "YOUR NAME",
+  author: "Mark 10:14 Sermons",
   verse: {
     text: "Let the little children come to me, and do not hinder them, for the kingdom of God belongs to such as these.",
     reference: "Mark 10:14 (NIV)",
