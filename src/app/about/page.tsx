@@ -1,15 +1,15 @@
 import type { Metadata } from "next";
-import { baseOpenGraph } from "@/lib/site";
+import Link from "next/link";
+import { baseOpenGraph, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About",
-  // TODO: Replace with a one-sentence description of the site's purpose.
-  description: "About Mark 10:14, a free collection of children's sermons.",
+  description:
+    "Children's sermons written and presented over the last 15+ years, collected here so they can be preserved and shared freely with churches, teachers, and families.",
   alternates: { canonical: "/about/" },
   openGraph: { ...baseOpenGraph, type: "website", url: "/about/" },
 };
 
-// TODO: Replace the placeholder text below with your own words.
 export default function AboutPage() {
   return (
     <article>
@@ -17,24 +17,94 @@ export default function AboutPage() {
 
       <div className="prose prose-lg mt-8 max-w-none prose-stone prose-headings:font-serif prose-headings:text-ink">
         <p className="lead">
-          <em>[Placeholder]</em> Describe the purpose of this site here: why you write children&rsquo;s
-          sermons, who they&rsquo;re for, and how others are welcome to use them.
+          I started writing children&rsquo;s sermons back in 2010 after being
+          called by the Holy Spirit seemingly out of nowhere - that&apos;s an
+          entirely different story. On Sunday mornings, the kids would come up
+          front during the worship service, sit down on the steps, and wait to
+          see what I had brought them that day. This site is my way of
+          preserving those messages and sharing them with anyone who might find
+          them useful.
+        </p>
+
+        <p>
+          Over the years, the ideas came from just about everywhere: a
+          restaurant in an airport, a morning when I hit every red light on the
+          way to church, a local radio show, the back seat of the car on the way
+          to soccer practice, YouTube videos of people walking into fountains
+          while staring at their phones, and even a drug commercial on TV. Most
+          weeks, I started with the Gospel reading and asked myself one
+          question: what in a child&rsquo;s everyday world could help them see
+          what Jesus was saying?
+        </p>
+
+        <p>
+          Also, my name is Mark and, as the author of these sermons, I thought
+          the reference to Mark 10:14 would be a fitting.
+        </p>
+
+        <p>
+          The result is a mix of object lessons, games, quizzes, skits, poems,
+          and a few silly songs. Some follow the seasons of the church year,
+          from Advent and Christmas through Lent, Easter, Pentecost, and Trinity
+          Sunday. Others are just for an ordinary Sunday. Almost all of them ask
+          the children to talk, guess, vote, or shout out an answer, because
+          kids remember what they get to be a part of.
         </p>
 
         <h2>Why &ldquo;Mark 10:14&rdquo;?</h2>
+        <blockquote>
+          <p>
+            &ldquo;{site.verse.text}&rdquo;
+            <br />
+            <span className="text-base not-italic">
+              &mdash; {site.verse.reference}
+            </span>
+          </p>
+        </blockquote>
         <p>
-          <em>[Placeholder]</em> Share what this verse means to you and to your ministry.
+          When people brought their children to Jesus, the disciples tried to
+          send them away. Jesus wouldn&rsquo;t have it. He welcomed the
+          children, took them in His arms, and blessed them. A children&rsquo;s
+          sermon is a small way of doing the same thing: making room for the
+          youngest people in church, right up front, and telling them that
+          God&rsquo;s love is for them too.
         </p>
 
         <h2>Using these sermons</h2>
         <p>
-          <em>[Placeholder]</em> Let visitors know how they may use and adapt these sermons in their own
-          congregations, classrooms, or homes.
+          Please use them! Pastors, Sunday school teachers, children&rsquo;s
+          ministry leaders, parents, and grandparents are all welcome to read,
+          adapt, and present any of these messages in their own congregations,
+          classrooms, or homes. Change the stories to fit your own life, swap in
+          your own examples, and make them yours. A mention of where you found
+          them is always appreciated, but never required.
+        </p>
+        <p>
+          Each sermon lists its Bible passages, the church season it fits (if
+          any), and any materials you&rsquo;ll need. The italic note at the top
+          of each one explains where the idea came from or offers tips for
+          presenting it. Use the <strong>Save as PDF</strong> button on any
+          sermon to print a clean copy to bring with you.
+        </p>
+        <p>
+          A few sermons borrow a song lyric, a poem, or a prayer from someone
+          else. Those are credited where they appear, and they belong to their
+          original authors.
+        </p>
+        <p>
+          Start by <Link href="/">browsing all the sermons</Link>, or{" "}
+          <Link href="/search/">search</Link> for a Bible passage, a season, or
+          a topic.
         </p>
 
         <h2>About the author</h2>
         <p>
-          <em>[Placeholder]</em> A few words about yourself and your church.
+          Father, husband, outdoorsman, and a lifelong believer. It took me a
+          long time to really understand what God&rsquo;s Word is all about, and
+          creating these children&rsquo;s sermons has helped me understand the
+          Bible just as much as, if not more, than the children I presented them
+          to. I hope they bring a little joy, and a little of God&rsquo;s love,
+          to your Sunday mornings too.
         </p>
       </div>
     </article>
