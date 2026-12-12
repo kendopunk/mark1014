@@ -90,7 +90,13 @@ export default async function SermonPage({ params }: PageProps<"/sermons/[slug]"
           {sermon.title}
         </h1>
         {sermon.season && (
-          <p className="mt-2 text-ink-soft" data-pagefind-ignore>
+          // Indexed (and weighted above body text) so searching "Advent" or "Lent"
+          // finds sermons for that season; also exposed as a "season" filter.
+          <p
+            className="mt-2 text-ink-soft"
+            data-pagefind-filter="season"
+            data-pagefind-weight="5"
+          >
             {sermon.season}
           </p>
         )}

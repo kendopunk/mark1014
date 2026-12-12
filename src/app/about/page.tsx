@@ -39,7 +39,7 @@ export default function AboutPage() {
 
         <p>
           Also, my name is Mark and, as the author of these sermons, I thought
-          the reference to Mark 10:14 would be a fitting.
+          the reference to Mark 10:14 would be fitting.
         </p>
 
         <p>
@@ -72,12 +72,12 @@ export default function AboutPage() {
 
         <h2>Using these sermons</h2>
         <p>
-          Please use them! Pastors, Sunday school teachers, children&rsquo;s
-          ministry leaders, parents, and grandparents are all welcome to read,
-          adapt, and present any of these messages in their own congregations,
-          classrooms, or homes. Change the stories to fit your own life, swap in
-          your own examples, and make them yours. A mention of where you found
-          them is always appreciated, but never required.
+          Pastors, Sunday school teachers, children&rsquo;s ministry leaders,
+          parents, and grandparents are all welcome to read, adapt, and present
+          any of these messages in their own congregations, classrooms, or
+          homes. Change the stories to fit your own life, swap in your own
+          examples, and make them yours. A mention of where you found them is
+          always appreciated, but never required.
         </p>
         <p>
           Each sermon lists its Bible passages, the church season it fits (if
