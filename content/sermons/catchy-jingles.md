@@ -12,6 +12,10 @@ tags: ["Bible", "God's Word", "memory", "music", "repetition", "interactive"]
 
 _Be ready to sing a few jingles (badly is fine) and point to the children to finish each line. Then turn to the grown-ups in the congregation for the oldies but goodies. They should know them._
 
+_At the time, SpongeBob SquarePants was extremely popular and had that catchy hook, but I realize that referring to it now might be outdated._
+
+---
+
 ## What's a Jingle?
 
 Does anyone know what a jingle is? _(Let the children answer.)_

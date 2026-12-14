@@ -13,6 +13,8 @@ tags: ["Christmas", "nativity", "poetry", "humor", "readers' theater"]
 
 _This telling of the Nativity story uses limericks. It works best with two readers: a narrator reads the story, and a helper reads the limericks in between._
 
+---
+
 ## Tonight's Story
 
 This Christmas Eve, we're going to tell the story of Jesus's birth in five minutes flat, and we're going to use limericks to help us along the way. What's a limerick? Well, if you don't know, just sit back and get comfortable, and you'll figure it out soon enough. Shall we begin?

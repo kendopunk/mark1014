@@ -13,6 +13,8 @@ tags: ["Christmas", "salvation", "sharing faith", "evangelism", "object lesson"]
 
 _This message is built around an E-ZPass, the electronic toll tag. I wrote it for Christmas Eve, but I think it works any time of year._
 
+---
+
 ## What Is This?
 
 I brought something to show you. Does anyone know what this is?

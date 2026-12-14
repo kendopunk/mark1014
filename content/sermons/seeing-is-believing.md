@@ -11,6 +11,8 @@ tags: ["faith", "believing", "Easter", "resurrection", "amazing facts"]
 
 _A companion to ["Ripley's Believe It or Not!"](/sermons/ripleys-believe-it-or-not/), written for a different Easter reading: Luke's story of the risen Jesus appearing to His disciples and eating a piece of fish._
 
+---
+
 ## Seeing Is Believing
 
 Have you ever heard the saying, "Seeing is believing"? A lot of times, when we hear an amazing fact, we're skeptical. That means we doubt it. We'd have trouble believing it unless we could actually see it for ourselves.

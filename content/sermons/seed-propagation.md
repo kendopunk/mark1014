@@ -26,6 +26,8 @@ tags:
 
 _Based on the readings for Proper 6, Year B: Ezekiel's tender cedar sprout and Jesus' parables of the growing seed and the mustard seed. The Bible quotations below are from The Living Bible. I did most of this from memory in front of the children, so feel free to tell the seed stories in your own words. Bring as many real seeds as you can for the kids to hold._
 
+---
+
 ## Seeds in the Bible
 
 Today's readings are all about seeds and growing things.

@@ -13,6 +13,8 @@ tags: ["faith", "believing", "Thomas", "Easter", "game"]
 
 _This message uses a Ripley's Believe It or Not! book and a guessing game to lead into the story of "Doubting" Thomas, which is read on the Sunday after Easter every year._
 
+---
+
 ## A Very Interesting Book
 
 I'm holding a very interesting book. It's called _Ripley's Believe It or Not!_, and it's named after a man named Robert Ripley. Mr. Ripley loved collecting strange and amazing facts that seem impossible but are actually true.

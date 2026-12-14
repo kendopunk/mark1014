@@ -18,6 +18,8 @@ tags:
 
 _This message uses the movie Home Alone as a lead-in to Luke's story of the boy Jesus in the Temple, which is read on the first Sunday after Christmas._
 
+---
+
 ## Home Alone
 
 The holidays are over for this year. That means things like decorations, holiday parties, and holiday sales are officially done.

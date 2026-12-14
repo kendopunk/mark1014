@@ -11,6 +11,8 @@ tags: ["temptation", "trust", "faith", "Lent", "family"]
 
 _Based on Matthew 4:1-11, the temptation of Jesus in the wilderness, which is read on the first Sunday in Lent._
 
+---
+
 ## Recap: Jesus in the Wilderness
 
 Jesus was led by the Spirit into the wilderness to be tempted by the devil. After going without food for forty days and forty nights, He was very, very hungry.

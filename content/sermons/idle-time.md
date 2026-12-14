@@ -10,7 +10,9 @@ materials: []
 tags: ["prayer", "gratitude", "patience", "everyday faith", "statistics"]
 ---
 
-_I got the idea for this one after hitting every red light on the way to church. The "lifetime" numbers below are fun estimates that get passed around, not exact science, so present them that way. Have the kids repeat the closing prayer after you, one line at a time._
+_After hitting every red light on the way to church, the idea for this message popped in my head. The "lifetime" numbers below are fun estimates that get passed around, not exact science, so present them that way. Have the kids repeat the closing prayer after you, one line at a time._
+
+---
 
 ## Eleven Red Lights
 

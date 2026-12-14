@@ -9,9 +9,11 @@ materials: []
 tags: ["choices", "following Jesus", "God's love", "game", "interactive"]
 ---
 
-_I got the idea for this one from the back seat of my car. When I drove my son and his friends to soccer practice, they'd play "Would You Rather?" the whole way there, and I'd sit up front and listen. Some of the choices they came up with were hilarious, and some were surprisingly hard. Kids love this game, and they take it very seriously!_
+_The idea for this one came from the back seat of my car. When I drove my son and his friends to soccer practice, they'd play "Would You Rather?" the whole way there, and I'd sit up front and listen. Some of the choices they came up with were hilarious, and some were surprisingly hard. Kids love this game, and they take it very seriously!_
 
 _An interactive game with three rounds: easy, medium, and impossible. Have the children raise their hands for each choice, or point to one side of the room for the first answer and the other side for the second. Keep it moving, and save the "impossible" round for last._
+
+---
 
 ## Let's Play a Game!
 

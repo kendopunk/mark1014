@@ -11,6 +11,8 @@ tags: ["Good Shepherd", "sheep", "animals", "church", "belonging", "game"]
 
 _A children's message for Good Shepherd Sunday. Quiz the children with a few favorites from the table below: name the animal and let them guess what a group of them is called. Alternatively, name the group and see if they can guess the animal._
 
+---
+
 ## Funny Names for Animal Groups
 
 Who likes animals? When animals are together in a group, we usually have special (and sometimes very funny) names for those groups.

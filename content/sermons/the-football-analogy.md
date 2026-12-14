@@ -11,6 +11,8 @@ tags: ["church", "football", "teamwork", "belonging", "humor"]
 
 _I put this one together from several "church football terms" lists that have been shared online over the years, because I thought it would be fun to describe our church in football terms. It works best in January or early February, when the NFL playoffs are on or right before the Super Bowl._
 
+---
+
 ## Are You Ready for Some Football?
 
 Who's been watching the football playoffs? Who's excited for the Super Bowl? Who has a favorite team?

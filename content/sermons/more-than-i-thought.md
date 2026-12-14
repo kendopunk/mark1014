@@ -7,10 +7,13 @@ scripture:
 summary: "Five loaves and two fish didn't look like nearly enough to feed a crowd. But with Jesus, the disciples had way more than they thought, and so do we."
 season: "Season after Pentecost"
 materials: []
-tags: ["feeding the 5,000", "miracles", "God's abundance", "trust", "eternal life"]
+tags:
+  ["feeding the 5,000", "miracles", "God's abundance", "trust", "eternal life"]
 ---
 
 _Based on Matthew 14:13-21, Jesus feeding the five thousand. In Matthew, this story comes right after Jesus hears that His cousin, John the Baptist, has been killed. That's why Jesus goes off by Himself. You can mention it gently or simply say that some sad things had happened._
+
+---
 
 ## More Than I Thought
 

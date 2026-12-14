@@ -11,6 +11,8 @@ tags: ["being prepared", "grace", "faith", "school", "humor"]
 
 _This message opens with a joke "homework assignment" and a story about a bad dream that nearly everyone has had: the surprise test you never studied for. Keep a straight face at the start and watch the reactions!_
 
+---
+
 ## The Homework Assignment
 
 OK, everyone, please pull out the homework assignment I gave you during my last Children's Message and hand it in.

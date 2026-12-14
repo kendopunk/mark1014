@@ -9,7 +9,9 @@ season: "Christmas"
 tags: ["time", "God's love", "Christmas", "kindness", "prayer"]
 ---
 
-_I came up with this children's message after spending 24 hours doing pretty much nothing, feeling bad about it, and then wondering what I could have done with all that time._
+_The evolution of this message came after spending 24 hours doing pretty much nothing, feeling bad about it, and then wondering what I could have done with all that time._
+
+---
 
 ## Amazing Things That Happen in 24 Hours
 

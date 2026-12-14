@@ -13,6 +13,8 @@ tags: ["forgiveness", "Jesus's power", "God's love", "object lesson", "poetry"]
 
 _Based on Mark 1:21-28, where Jesus drives an unclean spirit out of a man in Capernaum. Bring a few household cleaners to show the children, but keep them closed, and remind the kids to always ask a grown-up before using any cleaner._
 
+---
+
 ## Do You Help Clean?
 
 Do any of you help clean around the house? I do... but probably not enough, if you asked my wife.

@@ -11,6 +11,8 @@ tags: ["Trinity", "faith", "trust", "God's creation", "game"]
 
 _This one is about the mystery of the Trinity, which is hard for all of us to understand. So I explain it through things the human body just can't do. Have the children try each "impossible trick" along with you._
 
+---
+
 ## Can You Do This?
 
 _Hold up your left hand with your palm facing the congregation, and bend just your pinky without moving any other fingers. Then try it with your right hand._

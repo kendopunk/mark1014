@@ -12,6 +12,8 @@ tags: ["choices", "temptation", "God's grace", "object lesson", "food"]
 
 _Bring a box of a name-brand cereal and its store-brand knockoff to show the children._
 
+---
+
 ## Where Do I Get My Ideas?
 
 Every once in a while, people come up to me after a Children's Message and ask me how I get some of my ideas.

@@ -11,6 +11,8 @@ tags: ["John the Baptist", "fear", "courage", "faith", "Advent"]
 
 _Based on Mark 1:1-8, read on the second Sunday of Advent. Have fun with the long phobia names, and invite the children to try saying them, too._
 
+---
+
 ## What Are You Afraid Of?
 
 Raise your hand if you've ever been scared of something. Me too! Everybody is afraid of something.

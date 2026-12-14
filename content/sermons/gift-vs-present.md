@@ -14,6 +14,8 @@ tags:
 
 _Written for a Christmas Eve service. Ask each question and let the children answer by shouting "True!" or "False!" (or raising hands). There are no wrong answers, so have fun with it. A fun fact for leaders: the word "present" comes from a Latin word meaning "to place before someone," the same root as being "present" in a room._
 
+---
+
 ## Gift or Present?
 
 Tonight, we celebrate the birth of our Lord and Savior, Jesus Christ: the greatest **gift** we will ever receive in our lives. Wait a minute… or is He the greatest **present** we will ever receive? Hmm. I'm not exactly sure what the difference is.
@@ -37,7 +39,7 @@ Or say your parents really don't want to give you the **gift** of the newest, mo
 
 **3. Some people said a gift is more valuable than a present. What do you think?**
 
-If that's true, what happens when somebody gives us candles, funny bath soap, or a fruitcake? Do we re-present it, or re-gift it?
+If that's true, what happens when somebody gives us candles, funny bath soap, or a fruitcake? Do we re-present it, or do we **re-gift** it?
 
 By the way, has anybody here ever had fruitcake?
 

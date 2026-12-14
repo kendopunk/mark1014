@@ -12,6 +12,8 @@ tags: ["Good News", "miracles", "truth", "game", "Jesus"]
 
 _I got the idea for this children's message from a local radio show. The hosts had a bit called "Choose Your Shocking News," where they would read three wild news stories. Two were true and one was made up, and callers had to guess which one was fake. It works just as well with kids, and it sets up a wonderful surprise ending._
 
+---
+
 ## How to Play
 
 Today we're going to play a game called "Choose Your Shocking News." I'll read you three shocking headlines. Two are true and one is fake. After each round, raise your hand for the one you think is fake!
@@ -48,7 +50,7 @@ Because beef is getting so expensive, the Maryland (or your state) Department of
 
 ### 1. Monkey Escapes Zoo, Breaks into Home, and Watches Cartoons
 
-A Pennsylvania man was shocked to come home and find a monkey sitting on his couch, watching _SpongeBob SquarePants_.
+A Pennsylvania man was shocked to come home and find a monkey sitting on his couch, watching _The History Channel_.
 
 "I couldn't believe my eyes," said Henry Lantz. "I had gone out to run a few quick errands and left the door and a few windows open, since it's been so nice outside."
 

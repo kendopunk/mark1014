@@ -22,6 +22,8 @@ tags:
 
 _Based on John 4:5-42, Jesus and the Samaritan woman at the well, the Gospel for the third Sunday in Lent, Year A. Hand out the cups and set out the different kinds of water before you begin, and let the children choose while you share the water facts._
 
+---
+
 ## Which Water Would You Like?
 
 _(Hand out the cups and show the water choices.)_

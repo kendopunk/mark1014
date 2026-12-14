@@ -14,6 +14,8 @@ tags: ["Advent", "being prepared", "prayer", "kindness", "faith"]
 
 _I thought of this children's message while watching a "life hacks" video on YouTube about how to open a stubborn jar lid._
 
+---
+
 ## How to Open a Stubborn Jar
 
 I have a jar here with a really stubborn lid. Can anyone open it?

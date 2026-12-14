@@ -21,6 +21,8 @@ tags:
 
 _Based on Matthew 14:22-33, Jesus walking on the water, the Gospel for Proper 14, Year A. It comes the week after the feeding of the five thousand, so it pairs nicely with ["More Than I Thought"](/sermons/more-than-i-thought/). Have the children hold up their hands and try things out as you go through the trivia._
 
+---
+
 ## The Amazing Human Hand
 
 Everybody hold up your hands! Wiggle your fingers. Now touch your thumb to each one of your fingertips.

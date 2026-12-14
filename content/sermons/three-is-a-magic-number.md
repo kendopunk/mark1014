@@ -10,7 +10,9 @@ materials:
 tags: ["Trinity", "Trinity Sunday", "God", "Holy Spirit", "science", "numbers"]
 ---
 
-_I got the idea for this one from watching "Three Is a Magic Number," the very first Schoolhouse Rock! song, written by Bob Dorough in 1973. The water, ice, and steam comparison for the Trinity has been used by Sunday school teachers and preachers for generations. Pick and choose from the facts below. You don't need all of them._
+_This idea comes from "Three Is a Magic Number," the very first Schoolhouse Rock! song, written by Bob Dorough in 1973. The water, ice, and steam comparison for the Trinity has been used by Sunday school teachers and preachers for generations. Pick and choose from the facts below. You don't need all of them._
+
+---
 
 ## Interesting Facts About the Number Three
 

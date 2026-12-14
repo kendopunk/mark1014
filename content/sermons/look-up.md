@@ -22,6 +22,8 @@ _I thought of this one while watching YouTube videos of people so busy looking a
 
 _Bring your phone and keep it in your hand the whole time. Every so often, glance down at it in the middle of a sentence, then catch yourself and look back up. The kids will notice, and that's the point!_
 
+---
+
 ## My New Phone
 
 I got a new phone recently. It's pretty nice! It's a lot bigger than my old one, and it's faster, and it does all kinds of things. I find myself using it a lot more. That can be a good thing **and** a bad thing.

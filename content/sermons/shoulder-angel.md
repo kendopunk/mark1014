@@ -20,6 +20,8 @@ tags:
 
 _Inspired by an old Little Rascals short, which I think was ["Mama's Little Pirate"](https://www.wikipedia.org/wiki/Mama%27s_Little_Pirate) (1934). For the "Bad" and "Good" columns, ask two helpers (older kids or another adult) to stand behind you, one at each shoulder, and read the lines. Then let the children vote on which voice to listen to. Bonus points if your helpers can dress up a bit, LOL._
 
+---
+
 ## What's a Shoulder Angel?
 
 Have you ever seen this in a cartoon or a movie? Somebody is trying to decide what to do. All of a sudden, a little angel pops up on one shoulder and tells them to do the right thing. Then a little devil pops up on the other shoulder and tells them to do the wrong thing! And the two of them start arguing.

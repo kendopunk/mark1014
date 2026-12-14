@@ -21,6 +21,8 @@ tags:
 
 _For Transfiguration Sunday, the last Sunday before Lent. The Gospel story below follows Mark 9:2-9. It helps to write the trans- words on a poster or whiteboard so the children can see them as you go._
 
+---
+
 ## Do You Speak Another Language?
 
 How many of you speak another language besides English? _(Take a poll. Ask a few children to say something in their other language.)_

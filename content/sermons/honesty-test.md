@@ -10,6 +10,8 @@ tags: ["honesty", "trust", "faithfulness", "choices", "humor"]
 
 _A multiple-choice "honesty test." Read each question, let the children vote on an answer (A, B, or C), and have some fun with the silly ones._
 
+---
+
 ## Take the Honesty Test
 
 **1.** You go to the dentist for your regular cleaning. You know you don't floss very much, but when the dentist asks if you do, you say:

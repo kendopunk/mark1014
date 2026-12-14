@@ -21,6 +21,8 @@ tags:
 
 _For the Sunday before or after Ascension Day, which is always on a Thursday, 40 days after Easter. You'll need a helium balloon. Hold onto the string tightly (or tie it to your wrist) until you're ready to let it go!_
 
+---
+
 ## Going Up!
 
 This week, the church celebrates the **Ascension** of Jesus. "Ascension" comes from the word "ascend," which means **to go up**.

@@ -15,6 +15,8 @@ tags: ["Fourth of July", "freedom", "Jesus", "salvation", "patriotic"]
 
 _A patriotic one, for the Sunday closest to the Fourth of July. Pass out the cookies at the start and talk about their colors and the plate before you begin. Before you present it, figure out how many years it's been since 1776._
 
+---
+
 ## What Does Independence Mean?
 
 _(Pass out the cookies. Ask the children what they notice about the colors, and about the plate.)_

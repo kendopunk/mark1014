@@ -4,8 +4,12 @@ scripture:
   - "Mark 1:28"
   - "Matthew 22:37-39"
   - "Matthew 28:19-20"
-summary: 'I came up with the idea for this one in an airport after seeing a restaurant sign for "World Famous Buffalo Wings".  But simply calling something World Famous doesn''t make it so. Jesus truly is world famous, and it''s our job to keep spreading His message of love and forgiveness.'
+summary: "Simply calling something World Famous doesn't make it so. Jesus truly is world famous, and it's our job to keep spreading His message of love and forgiveness."
 tags: ["sharing faith", "evangelism", "love", "forgiveness", "Jesus"]
+---
+
+_I came up with the idea for this one in an airport after seeing a restaurant sign for "World Famous Buffalo Wings". I had never heard of the place (or its wings) before._
+
 ---
 
 This might be a strange way to start off a Children's Message, but who likes Buffalo wings?

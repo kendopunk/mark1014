@@ -12,6 +12,8 @@ tags: ["God's love", "grace", "sharing faith", "evangelism", "humor"]
 
 _I thought of this one while walking through a mall food court._
 
+---
+
 ## The Food Court
 
 Have any of you ever been to the food court at the mall? Do you have a favorite place to eat there?
