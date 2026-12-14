@@ -24,7 +24,9 @@ A static site (Next.js App Router, `output: "export"`) that publishes children's
 
 - `npm run build` = `next build && pagefind --site out`. The index is written to `out/pagefind/` and does not exist in `next dev`.
 - Only elements with `data-pagefind-body` are indexed (the sermon `<article>`). Filters use `data-pagefind-filter` (scripture, season, tag), and excerpt noise is excluded with `data-pagefind-ignore`. The season line is indexed with `data-pagefind-weight="5"` so season searches rank above passing mentions in body text, and tags are indexed with `data-pagefind-weight="3"` so tag searches (e.g. "object lesson") also find tagged sermons.
-- The UI is loaded at runtime from `/pagefind/pagefind-ui.js` in `src/components/PagefindSearch.tsx`. Do not import it through the bundler.
+- The search UI (`src/components/PagefindSearch.tsx`) is custom, built on the Pagefind JS API imported at runtime from `/pagefind/pagefind.js` (with `webpackIgnore`/`turbopackIgnore`). Do not import it through the bundler. The filter sidebar stays visible with an empty search box, and filter-only searches use `pagefind.search(null, { filters })`. Values within one filter group are OR'd (`any`), groups are AND'd.
+- Result blurbs come from a hidden `data-pagefind-meta="summary"` element, not Pagefind's page excerpt (which starts in the header and reads as a jumble). Keyword matches are shown as section sub-results with highlights.
+- The season filter uses the base season ("Easter (Mother's Day)" → "Easter") and is sorted in church-year order in the sidebar.
 
 ## SEO
 

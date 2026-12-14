@@ -74,6 +74,12 @@ export default async function SermonPage({ params }: PageProps<"/sermons/[slug]"
         <SavePdfButton title={sermon.title} />
       </div>
 
+      {/* Not shown on the page: gives search results a clean blurb (meta.summary).
+          data-pagefind-ignore keeps it out of the word index; meta is still captured. */}
+      <p className="hidden" data-pagefind-ignore data-pagefind-meta="summary">
+        {sermon.summary}
+      </p>
+
       <header className="mt-6 mb-8 border-b border-gold-light pb-6 print:mt-0">
         {sermon.scriptures.length > 0 && (
           // One element per passage so each becomes its own Pagefind filter value.
@@ -91,10 +97,11 @@ export default async function SermonPage({ params }: PageProps<"/sermons/[slug]"
         </h1>
         {sermon.season && (
           // Indexed (and weighted above body text) so searching "Advent" or "Lent"
-          // finds sermons for that season; also exposed as a "season" filter.
+          // finds sermons for that season; the base season is also a "season" filter.
           <p
             className="mt-2 text-ink-soft"
-            data-pagefind-filter="season"
+            // Filter on the base season, so "Easter (Mother's Day)" is listed under "Easter".
+            data-pagefind-filter={`season:${sermon.season.replace(/\s*\(.*\)$/, "")}`}
             data-pagefind-weight="5"
           >
             {sermon.season}

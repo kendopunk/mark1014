@@ -13,7 +13,7 @@ export default function SearchPage() {
     <section>
       <h1 className="font-serif text-4xl font-semibold">Search Sermons</h1>
       <p className="mt-2 mb-8 text-ink-soft">
-        Search by title, scripture, theme, or any word in a sermon.
+        Search by any word in a sermon, or browse by scripture, season, or tag.
       </p>
       <PagefindSearch />
     </section>

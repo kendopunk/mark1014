@@ -57,7 +57,9 @@ function readSermonFile(fileName: string) {
 
   if (!data.title) throw new Error(`Sermon "${fileName}" is missing a title`);
   if (data.order != null && !Number.isFinite(data.order)) {
-    throw new Error(`Sermon "${fileName}" has an invalid order: "${data.order}". Use a number.`);
+    throw new Error(
+      `Sermon "${fileName}" has an invalid order: "${data.order}". Use a number.`,
+    );
   }
 
   const meta: SermonMeta = {
@@ -78,7 +80,8 @@ function readSermonFile(fileName: string) {
 function sermonFiles(): string[] {
   // Referencing contentVersion keeps the import from being optimized away, so
   // Next.js links this module to the generated file and reloads it on change.
-  if (!contentVersion) throw new Error("Run `npm install` to generate content-version.ts");
+  if (!contentVersion)
+    throw new Error("Run `npm install` to generate content-version.ts");
   if (!fs.existsSync(SERMONS_DIR)) return [];
   return fs.readdirSync(SERMONS_DIR).filter((f) => f.endsWith(".md"));
 }
@@ -99,12 +102,60 @@ export function getAllSermons(): SermonMeta[] {
     .sort(compareSermons);
 }
 
+type MdNode = {
+  type: string;
+  value?: string;
+  depth?: number;
+  children?: MdNode[];
+  data?: { hProperties?: Record<string, unknown> };
+};
+
+function nodeText(node: MdNode): string {
+  return node.value ?? (node.children ?? []).map(nodeText).join("");
+}
+
+/**
+ * Gives every heading an id ("## Side Effects" -> id="side-effects"), so each
+ * section can be linked to, and so Pagefind can show matching sections
+ * (sub-results) in search. remark-html prefixes ids with "user-content-".
+ */
+function remarkHeadingIds() {
+  return (tree: MdNode) => {
+    const used = new Map<string, number>();
+    const walk = (node: MdNode) => {
+      if (node.type === "heading") {
+        const base =
+          nodeText(node)
+            .toLowerCase()
+            .replace(/[\u2018\u2019']/g, "")
+            .replace(/[^a-z0-9]+/g, "-")
+            .replace(/^-|-$/g, "") || "section";
+        const n = used.get(base) ?? 0;
+        used.set(base, n + 1);
+        node.data = {
+          ...node.data,
+          hProperties: {
+            ...node.data?.hProperties,
+            id: n ? `${base}-${n}` : base,
+          },
+        };
+      }
+      node.children?.forEach(walk);
+    };
+    walk(tree);
+  };
+}
+
 export async function getSermon(slug: string): Promise<Sermon | null> {
   const fileName = `${slug}.md`;
   if (!sermonFiles().includes(fileName)) return null;
 
   const { meta, content } = readSermonFile(fileName);
-  const processed = await remark().use(remarkGfm).use(remarkHtml).process(content);
+  const processed = await remark()
+    .use(remarkGfm)
+    .use(remarkHeadingIds)
+    .use(remarkHtml)
+    .process(content);
 
   return { ...meta, html: processed.toString() };
 }

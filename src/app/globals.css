@@ -34,23 +34,6 @@ body {
   background-repeat: no-repeat;
 }
 
-/* Pagefind UI theming — see https://pagefind.app/docs/ui/ */
-.pagefind-ui {
-  --pagefind-ui-primary: var(--color-gold);
-  --pagefind-ui-text: var(--color-ink);
-  --pagefind-ui-background: var(--color-parchment);
-  --pagefind-ui-border: var(--color-gold-light);
-  --pagefind-ui-tag: var(--color-linen);
-  --pagefind-ui-border-width: 1px;
-  --pagefind-ui-border-radius: 12px;
-  --pagefind-ui-font: var(--font-sans);
-}
-
-.pagefind-ui mark {
-  background-color: var(--color-gold-light);
-  color: inherit;
-}
-
 /* Sermon scripture quotes already include their own quotation marks. */
 .prose blockquote p::before,
 .prose blockquote p::after {

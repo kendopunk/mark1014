@@ -183,5 +183,5 @@ Each sermon page has a **Save as PDF** button. It opens the browser's print dial
 
 - **Site name, URL, author, tagline, verse:** `src/lib/site.ts`
 - **Colors and fonts:** the `@theme` block in `src/app/globals.css` and the font imports in `src/app/layout.tsx`
-- **Search appearance:** the `.pagefind-ui` CSS variables in `globals.css` ([Pagefind UI docs](https://pagefind.app/docs/ui/))
+- **Search appearance:** `src/components/PagefindSearch.tsx`, a custom UI built on the [Pagefind JS API](https://pagefind.app/docs/api/) and styled with the site's Tailwind tokens
 - **What gets indexed:** only elements marked `data-pagefind-body` (the sermon article). Use `data-pagefind-ignore` to exclude parts of a page.
