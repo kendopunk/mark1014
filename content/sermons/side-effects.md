@@ -11,7 +11,7 @@ materials:
 tags: ["God's love", "prayer", "fruit of the Spirit", "humor", "skit"]
 ---
 
-_I got the idea for this one from watching pharmaceutical commercials on TV. I asked our church pianist to assist me by playing that soft, cheerful commercial background music, and it made all the difference. Read the side effects as fast as you can, just like the commercials do. You should get an awesome response from the congregation._
+_This one comes from watching pharmaceutical commercials on TV. I asked our church pianist to assist me by playing that soft, cheerful commercial background music, and it made all the difference. Read the side effects as fast as you can, just like the commercials do. You should get an awesome response from the congregation._
 
 ---
 
